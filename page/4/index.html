@@ -513,7 +513,7 @@
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">96</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">97</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -553,7 +553,7 @@
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">96</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">97</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -568,6 +568,85 @@
 			<div class="main-content">
 				<div class="home-content-container">
     <ul class="home-article-list">
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2025/03/16/2025ciscn-ccb%E6%B5%99%E6%B1%9F%E8%B5%9B%E5%8C%BA%E5%8D%8A%E5%86%B3%E8%B5%9B/">
+                            2025ciscn&amp;ccb浙江赛区半决赛
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                            今年赛题强度很高，web一道fix二十多解，其他题attack和fix应该都是个位数解；pwn一道fix60解，一道30解，还有两道个位数解
+
+
+渗透队友还是很强的
+
+
+最后拿到25名
+Pwnpwn的附件有一道是web-pwn，不知道二进制文件在哪，我就fix了两道，30解的题10次用完也没fix出来（还是修得太慢没拿到应有的分数😥）
+Quantum这里有格式化字符串漏洞但是没用
+
+
+把0...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sun Mar 16 2025 19:50:16 GMT+0800">
+                
+                    2025-03-16
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/%E6%AF%94%E8%B5%9Bwp/">比赛wp</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/awdp-pwn/">awdp_pwn</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2025/03/16/2025ciscn-ccb%E6%B5%99%E6%B1%9F%E8%B5%9B%E5%8C%BA%E5%8D%8A%E5%86%B3%E8%B5%9B/">阅读全文<span class="seo-reader-text">2025ciscn&amp;ccb浙江赛区半决赛</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
         
             <li class="home-article-item">
 
@@ -856,17 +935,17 @@ Base64核心：三转四
                     
                         <li>
                             
-                            <a href="/tags/AES/">AES</a>&nbsp;
-                        </li>
-                    
-                        <li>
-                            | 
                             <a href="/tags/TEA/">TEA</a>&nbsp;
                         </li>
                     
                         <li>
                             | 
                             <a href="/tags/RC4/">RC4</a>&nbsp;
+                        </li>
+                    
+                        <li>
+                            | 
+                            <a href="/tags/AES/">AES</a>&nbsp;
                         </li>
                     
                 </ul>
@@ -1134,12 +1213,12 @@ Base64核心：三转四
                     
                         <li>
                             
-                            <a href="/tags/AES/">AES</a>&nbsp;
+                            <a href="/tags/TEA/">TEA</a>&nbsp;
                         </li>
                     
                         <li>
                             | 
-                            <a href="/tags/TEA/">TEA</a>&nbsp;
+                            <a href="/tags/AES/">AES</a>&nbsp;
                         </li>
                     
                         <li>
@@ -1219,99 +1298,6 @@ Base64核心：三转四
                 </div>
             </li>
         
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2024/11/12/%E6%B5%99%E6%B1%9F%E7%9C%81%E7%9C%81%E8%B5%9B2024%E5%86%B3%E8%B5%9Bwp/">
-                            浙江省省赛2024决赛wp
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                            ReRe2upx魔改
-
-
-
-
-然后直接base64变表
-
-
-
-
-Re1
-
-Rc4得到真正的key
-
-
-12345678910111213141516171819202122232425def rc4(data, key):    S = list(range(256))    j = 0    out = []    for i in range(256):        j = (j + ...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Tue Nov 12 2024 09:38:17 GMT+0800">
-                
-                    2024-11-12
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/%E6%AF%94%E8%B5%9Bwp/">比赛wp</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/AES/">AES</a>&nbsp;
-                        </li>
-                    
-                        <li>
-                            | 
-                            <a href="/tags/frida/">frida</a>&nbsp;
-                        </li>
-                    
-                        <li>
-                            | 
-                            <a href="/tags/RC4/">RC4</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2024/11/12/%E6%B5%99%E6%B1%9F%E7%9C%81%E7%9C%81%E8%B5%9B2024%E5%86%B3%E8%B5%9Bwp/">阅读全文<span class="seo-reader-text">浙江省省赛2024决赛wp</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
     </ul>
 
     <div class="home-paginator px-7 py-5">
@@ -1342,7 +1328,7 @@ Rc4得到真正的key
                 
                 <p class="post-count space-x-0.5">
                     <span>
-                        共撰写了 96 篇文章
+                        共撰写了 97 篇文章
                     </span>
                     
                 </p>
