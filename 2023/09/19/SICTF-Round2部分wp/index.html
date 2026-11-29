@@ -94,7 +94,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://j1ya-22.github.io/images/redefine-og.webp">
 <meta property="article:published_time" content="2023-09-19T13:09:27.000Z">
-<meta property="article:modified_time" content="2026-10-04T13:50:51.830Z">
+<meta property="article:modified_time" content="2026-11-29T02:51:47.711Z">
 <meta property="article:author" content="j1ya">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://j1ya-22.github.io/images/redefine-og.webp">
@@ -531,8 +531,8 @@
     
         <span class="article-date article-meta-item">
             <i class="fa-regular fa-wrench"></i>&nbsp;
-            <span class="desktop">2026-10-04 21:50:51</span>
-            <span class="mobile">2026-10-04 21:50:51</span>
+            <span class="desktop">2026-11-29 10:51:47</span>
+            <span class="mobile">2026-11-29 10:51:47</span>
             <span class="hover-info">更新</span>
         </span>
     
@@ -595,7 +595,7 @@
 <img  
                      lazyload
                      src="/images/loading.svg"
-                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694263109330-e8388511-4c14-4284-b84c-4c6000e8daf0.png"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1791120054035-c54cb475-578b-4878-92b8-05cf1d34d0e3.png"
                       class="" title="img"
                 >
 
@@ -679,6 +679,140 @@
                       class="" title="img"
                 >
 
+<h2 id="Misc"><a href="#Misc" class="headerlink" title="Misc"></a>Misc</h2><h3 id="babyzip"><a href="#babyzip" class="headerlink" title="babyzip"></a>babyzip</h3><p>只有一个zip还加密了</p>
+<p>先爆破密码发现不行</p>
+<p>看一下加密方式，想到明文攻击</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694344757008-83a37f05-6666-4109-97e5-aac8b27c91a2.png"
+                      class="" title="img"
+                >
+
+<p>先恢复密钥</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694229434161-4bfdf09b-c3ca-493e-acbd-245e24e5be81.png"
+                      class="" title="img"
+                >
+
+<p>得到flag.png</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694229644583-3eb5a5d8-95c6-473a-9357-3f5cdcecb192.png"
+                      class="" title="img"
+                >
+
+<p>图片末尾就是flag</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694228258120-c8f4d4d5-02e9-4c8f-94d2-936160f8b3c8.png"
+                      class="" title="img"
+                >
+
+<h3 id="fast-morse"><a href="#fast-morse" class="headerlink" title="fast_morse"></a>fast_morse</h3><p>在线音频morse解密</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694851122779-78eef2ac-74ea-46f7-8856-0e33ec346065.png"
+                      class="" title="img"
+                >
+
+<h3 id="Pixel-art"><a href="#Pixel-art" class="headerlink" title="Pixel_art"></a>Pixel_art</h3><p>zsteg发现隐藏了一张图片，010直接搜文件头尾是搜不到的，还有提取方法</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694859471137-c94182df-ecdb-45fa-bf90-0852fd8b1845.png"
+                      class="" title="img"
+                >
+
+<p>用工具提取图片的rgb信息</p>
+<p><a class="link"   target="_blank" rel="noopener" href="https://cn.office-converter.com/png-to-rgb" >https://cn.office-converter.com/png-to-rgb<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a></p>
+<p>也可以写脚本，像素值转ascii</p>
+<div class="code-container" data-rel="Python"><figure class="iseeu highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">from</span> PIL <span class="keyword">import</span> Image</span><br><span class="line">im = Image.<span class="built_in">open</span>(<span class="string">&#x27;./out.png&#x27;</span>)</span><br><span class="line">width,height = im.size</span><br><span class="line">bin_out = <span class="string">&quot;&quot;</span></span><br><span class="line">int_out = <span class="string">&quot;&quot;</span></span><br><span class="line"><span class="keyword">for</span> y <span class="keyword">in</span> <span class="built_in">range</span>(height):</span><br><span class="line"><span class="keyword">for</span> x <span class="keyword">in</span> <span class="built_in">range</span>(width):</span><br><span class="line">r,g,b = im.getpixel((x,y))</span><br><span class="line">int_out += <span class="built_in">chr</span>(r) + <span class="built_in">chr</span>(g) + <span class="built_in">chr</span>(b)</span><br><span class="line"><span class="built_in">print</span>(int_out)</span><br></pre></td></tr></table></figure></div>
+
+<p>大部分 brainfuck 的生成网站，最前面都是………………</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694859710846-83b5be0d-8e39-4fee-b116-4dd6b4b92a69.png"
+                      class="" title="img"
+                >
+
+<p>第一次真正用到ook，是brainfuck的变体</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694859769469-7d00b076-7c8f-4a50-8110-607ed3a183c1.png"
+                      class="" title="img"
+                >
+
+<h3 id="ez-shark-1"><a href="#ez-shark-1" class="headerlink" title="ez-shark-1"></a>ez-shark-1</h3><p>追踪tcp，明显冰蝎，对之后的每个tcp流里的base64数据进行恢复</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1723187951896-34eafe1f-33f2-4dd2-9eac-d4e188576256.png"
+                      class="" title="img"
+                >
+
+<p>发现可以正常解密</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1723187893299-01b786f4-cc25-4625-9ee6-6e6a5e38c790.png"
+                      class="" title="img"
+                >
+
+<p>Gron 指的是 Gronsfeld</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1723187875573-d647e318-48b1-4d24-ae9b-b1d0fe1c2046.png"
+                      class="" title="img"
+                >
+
+<p>继续往后追踪</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1723188115797-c3e7d917-f6fa-46ff-9f74-341acfb0dd8a.png"
+                      class="" title="img"
+                >
+
+<p>回显</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1723188237874-90155f72-1d0e-45b6-8c0f-20a54c5b91bb.png"
+                      class="" title="img"
+                >
+
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694926382506-88cc19a9-bd7e-4608-bec8-dead85c7c768.png"
+                      class="" title="img"
+                >
+
+<p>回显</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694928279737-9253bc85-e517-4033-a3ef-de9d7686de78.png"
+                      class="" title="img"
+                >
+
+<p>脚本解密</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2023/09/19/SICTF-Round2%E9%83%A8%E5%88%86wp/1694929394960-ae0bb900-9fc8-45be-9ff9-eec2d7d3f987.png"
+                      class="" title="img"
+                >
+
 		</div>
 
 		
@@ -692,7 +826,7 @@
         
             <li>
                 <strong>更新于
-                    :</strong> 2026-10-04 21:50:51
+                    :</strong> 2026-11-29 10:51:47
             </li>
         
         <li>
@@ -821,7 +955,7 @@
 	<div class="post-toc">
 		<div class="toc-title">目录</div>
 		<div class="page-title">SICTF#Round2部分wp</div>
-		<ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#Reverse"><span class="nav-text">Reverse</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#pyc"><span class="nav-text">pyc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#myobject"><span class="nav-text">myobject</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#chbase"><span class="nav-text">chbase</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#base64"><span class="nav-text">base64</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#java"><span class="nav-text">java</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Pwn"><span class="nav-text">Pwn</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#shop"><span class="nav-text">shop</span></a></li></ol></li></ol>
+		<ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#Reverse"><span class="nav-text">Reverse</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#pyc"><span class="nav-text">pyc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#myobject"><span class="nav-text">myobject</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#chbase"><span class="nav-text">chbase</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#base64"><span class="nav-text">base64</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#java"><span class="nav-text">java</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Pwn"><span class="nav-text">Pwn</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#shop"><span class="nav-text">shop</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Misc"><span class="nav-text">Misc</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#babyzip"><span class="nav-text">babyzip</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#fast-morse"><span class="nav-text">fast_morse</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Pixel-art"><span class="nav-text">Pixel_art</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ez-shark-1"><span class="nav-text">ez-shark-1</span></a></li></ol></li></ol>
 
 	</div>
 </div>
