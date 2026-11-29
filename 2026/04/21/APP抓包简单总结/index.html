@@ -94,7 +94,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://j1ya-22.github.io/images/redefine-og.webp">
 <meta property="article:published_time" content="2026-04-21T07:31:30.000Z">
-<meta property="article:modified_time" content="2026-11-21T07:36:36.356Z">
+<meta property="article:modified_time" content="2026-11-21T07:46:28.262Z">
 <meta property="article:author" content="j1ya">
 <meta property="article:tag" content="Android">
 <meta name="twitter:card" content="summary">
@@ -532,8 +532,8 @@
     
         <span class="article-date article-meta-item">
             <i class="fa-regular fa-wrench"></i>&nbsp;
-            <span class="desktop">2026-11-21 15:36:36</span>
-            <span class="mobile">2026-11-21 15:36:36</span>
+            <span class="desktop">2026-11-21 15:46:28</span>
+            <span class="mobile">2026-11-21 15:46:28</span>
             <span class="hover-info">更新</span>
         </span>
     
@@ -629,7 +629,7 @@
 <div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">App</span><br><span class="line"> ↓ 内核按规则匹配</span><br><span class="line">REDIRECT</span><br><span class="line"> ↓</span><br><span class="line">手机 redir</span><br><span class="line"> ↓</span><br><span class="line">ADB reverse</span><br><span class="line"> ↓</span><br><span class="line">电脑 mitmproxy</span><br><span class="line"> ↓</span><br><span class="line">服务器</span><br></pre></td></tr></table></figure></div>
 
 <ol>
-<li>电脑端 SNI 中继：手机先将原始 TLS 数据送到电脑，SNI 中继读取 ClientHello 中可用的目标域名，向 mitmproxy 发出 CONNECT，再补发暂存的握手数据并持续转发， 依赖 ClientHello 中存在可读取的 服务器主机名</li>
+<li>电脑端 SNI 中继：手机先将原始 TLS 数据送到电脑，SNI 中继读取 ClientHello 中可用的目标域名，向 mitmproxy 发出 CONNECT，再补发暂存的握手数据并持续转发， 依赖 ClientHello 中存在可读取的服务器主机名</li>
 </ol>
 <div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">App</span><br><span class="line"> ↓ 内核按规则匹配</span><br><span class="line">REDIRECT</span><br><span class="line"> ↓</span><br><span class="line">ADB reverse</span><br><span class="line"> ↓</span><br><span class="line">电脑 SNI 中继</span><br><span class="line"> ↓</span><br><span class="line">mitmproxy</span><br><span class="line"> ↓</span><br><span class="line">服务器</span><br></pre></td></tr></table></figure></div>
 
@@ -649,7 +649,7 @@
         
             <li>
                 <strong>更新于
-                    :</strong> 2026-11-21 15:36:36
+                    :</strong> 2026-11-21 15:46:28
             </li>
         
         <li>
