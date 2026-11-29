@@ -94,7 +94,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://j1ya-22.github.io/images/redefine-og.webp">
 <meta property="article:published_time" content="2024-10-28T10:15:48.000Z">
-<meta property="article:modified_time" content="2026-11-29T06:19:17.596Z">
+<meta property="article:modified_time" content="2026-11-29T06:27:09.355Z">
 <meta property="article:author" content="j1ya">
 <meta property="article:tag" content="frida">
 <meta name="twitter:card" content="summary">
@@ -532,8 +532,8 @@
     
         <span class="article-date article-meta-item">
             <i class="fa-regular fa-wrench"></i>&nbsp;
-            <span class="desktop">2026-11-29 14:19:17</span>
-            <span class="mobile">2026-11-29 14:19:17</span>
+            <span class="desktop">2026-11-29 14:27:09</span>
+            <span class="mobile">2026-11-29 14:27:09</span>
             <span class="hover-info">更新</span>
         </span>
     
@@ -762,7 +762,7 @@
 <p>还可以import js代码，效果和直接frida类似</p>
 <h1 id="基本用法"><a href="#基本用法" class="headerlink" title="基本用法"></a>基本用法</h1><p>包名通过frida-ps -Ua查看</p>
 <p>Frida两种启动方式的区别：</p>
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">spawn` 模式：frida 重新打开一个进程并挂起，在启动的同时注入frida代码 `frida -U -f 包名 -l js路径 </span><br><span class="line">attch` 模式: attach到已经存在的进程，核心原理是ptrace修改进程内存，如果进程处于调试状态（traceid不等于0），则attach失败 `frida -U -n 包名 -l js路径</span><br></pre></td></tr></table></figure></div>
+<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">spawn` 模式：frida 重新打开一个进程并挂起，在启动的同时注入frida代码 `frida -U -f 包名 -l js路径 </span><br><span class="line">attch` 模式: attach到已经存在的进程，核心原理是ptrace修改进程内存，如果进程处于调试状态（traceid不等于0），则attach失败 `frida -U -N 包名 -l js路径</span><br></pre></td></tr></table></figure></div>
 
 <p>以下代码基于frida16</p>
 <h2 id="java层"><a href="#java层" class="headerlink" title="java层"></a>java层</h2><h3 id="hook自定义函数"><a href="#hook自定义函数" class="headerlink" title="hook自定义函数"></a>hook自定义函数</h3><p>hook native方法</p>
@@ -1098,7 +1098,7 @@
         
             <li>
                 <strong>更新于
-                    :</strong> 2026-11-29 14:19:17
+                    :</strong> 2026-11-29 14:27:09
             </li>
         
         <li>
