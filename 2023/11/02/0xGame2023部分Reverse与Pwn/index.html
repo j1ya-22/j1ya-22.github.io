@@ -94,7 +94,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://j1ya-22.github.io/images/redefine-og.webp">
 <meta property="article:published_time" content="2023-11-02T08:57:44.000Z">
-<meta property="article:modified_time" content="2026-10-05T14:09:23.436Z">
+<meta property="article:modified_time" content="2026-12-06T05:59:04.310Z">
 <meta property="article:author" content="j1ya">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://j1ya-22.github.io/images/redefine-og.webp">
@@ -531,8 +531,8 @@
     
         <span class="article-date article-meta-item">
             <i class="fa-regular fa-wrench"></i>&nbsp;
-            <span class="desktop">2026-10-05 22:09:23</span>
-            <span class="mobile">2026-10-05 22:09:23</span>
+            <span class="desktop">2026-12-06 13:59:04</span>
+            <span class="mobile">2026-12-06 13:59:04</span>
             <span class="hover-info">更新</span>
         </span>
     
@@ -575,7 +575,7 @@
 
 
 		<div class="article-content markdown-body px-2 sm:px-6 md:px-8 pb-8">
-			<h1 id="Week1"><a href="#Week1" class="headerlink" title="Week1"></a>Week1</h1><h2 id="Re"><a href="#Re" class="headerlink" title="Re"></a>Re</h2><h3 id="数字筑基"><a href="#数字筑基" class="headerlink" title="数字筑基"></a>数字筑基</h3><img  
+			<h1 id="Week1"><a href="#Week1" class="headerlink" title="Week1"></a>Week1</h1><h2 id="Reverse"><a href="#Reverse" class="headerlink" title="Reverse"></a>Reverse</h2><h3 id="数字筑基"><a href="#数字筑基" class="headerlink" title="数字筑基"></a>数字筑基</h3><img  
                      lazyload
                      src="/images/loading.svg"
                      data-src="/2023/11/02/0xGame2023%E9%83%A8%E5%88%86Reverse%E4%B8%8EPwn/1696126232725-2425fbbd-acc6-435f-8085-e2d41b2e2839.png"
@@ -598,7 +598,7 @@
                       class="" title="img"
                 >
 
-<p>也可以直接打开</p>
+<p>也可以直接打开看到flag</p>
 <img  
                      lazyload
                      src="/images/loading.svg"
@@ -622,12 +622,7 @@
                       class="" title="img"
                 >
 
-<img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/2023/11/02/0xGame2023%E9%83%A8%E5%88%86Reverse%E4%B8%8EPwn/1696126807536-b4ec6e5c-745e-4020-8148-ba7e25437643.png"
-                      class="" title="img"
-                >
+
 
 <h3 id="虚拟化神"><a href="#虚拟化神" class="headerlink" title="虚拟化神"></a>虚拟化神</h3><p>没有输入</p>
 <img  
@@ -682,7 +677,7 @@
                 >
 
 <p>gpt写一下，再根据以往经验修改</p>
-<div class="code-container" data-rel="Python"><figure class="iseeu highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">from</span> sympy <span class="keyword">import</span> symbols, Eq, solve</span><br><span class="line"></span><br><span class="line"><span class="comment"># 定义变量</span></span><br><span class="line">v4, v7, v8, v9, v10, v11 = symbols(<span class="string">&#x27;v4 v7 v8 v9 v10 v11&#x27;</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment"># 定义方程组</span></span><br><span class="line">equations = [</span><br><span class="line">    Eq(<span class="number">7</span> * v9 + <span class="number">5</span> * (v8 + v11) + <span class="number">2</span> * (v10 + <span class="number">4</span> * v7), <span class="number">0x12021DE669FC2</span>),</span><br><span class="line">    Eq(v4, v9 + v10 + <span class="number">2</span> * v10 + <span class="number">2</span> * (v11 + v7)),</span><br><span class="line">    Eq(v8 + <span class="number">2</span> * v4 + v4, <span class="number">0x159BFFC17D045</span>),</span><br><span class="line">    Eq(v10 + v9 + v11 + <span class="number">2</span> * v9 + <span class="number">2</span> * (v9 + v11 + <span class="number">2</span> * v9) + <span class="number">2</span> * (v8 + <span class="number">4</span> * v7), <span class="number">0xACE320D12501</span>),</span><br><span class="line">    Eq(v8 + <span class="number">2</span> * (v7 + v11 + v9 + <span class="number">2</span> * v10), <span class="number">0x733FFEB3A4FA</span>),</span><br><span class="line">    Eq(v8 + <span class="number">7</span> * v11 + <span class="number">8</span> * (v9 + v10) + <span class="number">5</span> * v7, <span class="number">0x1935EBA54EB28</span>)</span><br><span class="line">]</span><br><span class="line"></span><br><span class="line"><span class="comment"># 解方程组</span></span><br><span class="line">solutions = solve(equations)</span><br><span class="line"></span><br><span class="line"><span class="comment"># 转换解为16进制</span></span><br><span class="line"><span class="keyword">for</span> key <span class="keyword">in</span> solutions.keys():</span><br><span class="line">    solutions[key] = <span class="built_in">hex</span>(<span class="built_in">int</span>(solutions[key]))</span><br><span class="line"></span><br><span class="line"><span class="comment"># 输出16进制解</span></span><br><span class="line"><span class="built_in">print</span>(solutions)</span><br></pre></td></tr></table></figure></div>
+<div class="code-container" data-rel="Python"><figure class="iseeu highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">from</span> sympy <span class="keyword">import</span> symbols, Eq, solve</span><br><span class="line"></span><br><span class="line">v4, v7, v8, v9, v10, v11 = symbols(<span class="string">&#x27;v4 v7 v8 v9 v10 v11&#x27;</span>)</span><br><span class="line"></span><br><span class="line">equations = [</span><br><span class="line">    Eq(<span class="number">7</span> * v9 + <span class="number">5</span> * (v8 + v11) + <span class="number">2</span> * (v10 + <span class="number">4</span> * v7), <span class="number">0x12021DE669FC2</span>),</span><br><span class="line">    Eq(v4, v9 + v10 + <span class="number">2</span> * v10 + <span class="number">2</span> * (v11 + v7)),</span><br><span class="line">    Eq(v8 + <span class="number">2</span> * v4 + v4, <span class="number">0x159BFFC17D045</span>),</span><br><span class="line">    Eq(v10 + v9 + v11 + <span class="number">2</span> * v9 + <span class="number">2</span> * (v9 + v11 + <span class="number">2</span> * v9) + <span class="number">2</span> * (v8 + <span class="number">4</span> * v7), <span class="number">0xACE320D12501</span>),</span><br><span class="line">    Eq(v8 + <span class="number">2</span> * (v7 + v11 + v9 + <span class="number">2</span> * v10), <span class="number">0x733FFEB3A4FA</span>),</span><br><span class="line">    Eq(v8 + <span class="number">7</span> * v11 + <span class="number">8</span> * (v9 + v10) + <span class="number">5</span> * v7, <span class="number">0x1935EBA54EB28</span>)</span><br><span class="line">]</span><br><span class="line"></span><br><span class="line">solutions = solve(equations)</span><br><span class="line"></span><br><span class="line"><span class="comment"># 转换解为16进制</span></span><br><span class="line"><span class="keyword">for</span> key <span class="keyword">in</span> solutions.keys():</span><br><span class="line">    solutions[key] = <span class="built_in">hex</span>(<span class="built_in">int</span>(solutions[key]))</span><br><span class="line"></span><br><span class="line"><span class="built_in">print</span>(solutions)</span><br></pre></td></tr></table></figure></div>
 
 <img  
                      lazyload
@@ -707,7 +702,7 @@
                       class="" title="img"
                 >
 
-<p>去隐藏文件找</p>
+<p>去隐藏文件找，发现真正flag在。secret文件夹下</p>
 <img  
                      lazyload
                      src="/images/loading.svg"
@@ -882,7 +877,7 @@
                       class="" title="img"
                 >
 
-<h1 id="Week2"><a href="#Week2" class="headerlink" title="Week2"></a>Week2</h1><h2 id="Re-1"><a href="#Re-1" class="headerlink" title="Re"></a>Re</h2><h3 id="符文解密师"><a href="#符文解密师" class="headerlink" title="符文解密师"></a>符文解密师</h3><p>shift+f12</p>
+<h1 id="Week2"><a href="#Week2" class="headerlink" title="Week2"></a>Week2</h1><h2 id="Reverse-1"><a href="#Reverse-1" class="headerlink" title="Reverse"></a>Reverse</h2><h3 id="符文解密师"><a href="#符文解密师" class="headerlink" title="符文解密师"></a>符文解密师</h3><p>shift+f12</p>
 <img  
                      lazyload
                      src="/images/loading.svg"
@@ -1155,7 +1150,7 @@
                       class="" title="img"
                 >
 
-<h1 id="Week3"><a href="#Week3" class="headerlink" title="Week3"></a>Week3</h1><h2 id="Re-2"><a href="#Re-2" class="headerlink" title="Re"></a>Re</h2><h3 id="代码启示录"><a href="#代码启示录" class="headerlink" title="代码启示录"></a>代码启示录</h3><img  
+<h1 id="Week3"><a href="#Week3" class="headerlink" title="Week3"></a>Week3</h1><h2 id="Reverse-2"><a href="#Reverse-2" class="headerlink" title="Reverse"></a>Reverse</h2><h3 id="代码启示录"><a href="#代码启示录" class="headerlink" title="代码启示录"></a>代码启示录</h3><img  
                      lazyload
                      src="/images/loading.svg"
                      data-src="/2023/11/02/0xGame2023%E9%83%A8%E5%88%86Reverse%E4%B8%8EPwn/1697377387321-70a975f7-1f05-452a-8e80-2a64e7bb360b.png"
@@ -1352,7 +1347,7 @@
 
 <div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">0xGame&#123;f5bf50a3-9988-61ee-8c00-f3eddaccb39f&#125;</span><br></pre></td></tr></table></figure></div>
 
-<h3 id=""><a href="#" class="headerlink" title=""></a></h3><h1 id="Week4"><a href="#Week4" class="headerlink" title="Week4"></a>Week4</h1><h2 id="Re-3"><a href="#Re-3" class="headerlink" title="Re"></a>Re</h2><h3 id="二进制学徒"><a href="#二进制学徒" class="headerlink" title="二进制学徒"></a>二进制学徒</h3><img  
+<h3 id=""><a href="#" class="headerlink" title=""></a></h3><h1 id="Week4"><a href="#Week4" class="headerlink" title="Week4"></a>Week4</h1><h2 id="Reverse-3"><a href="#Reverse-3" class="headerlink" title="Reverse"></a>Reverse</h2><h3 id="二进制学徒"><a href="#二进制学徒" class="headerlink" title="二进制学徒"></a>二进制学徒</h3><img  
                      lazyload
                      src="/images/loading.svg"
                      data-src="/2023/11/02/0xGame2023%E9%83%A8%E5%88%86Reverse%E4%B8%8EPwn/1697974990638-dc68376a-eeb9-41b5-9160-a376e0a0aa32.png"
@@ -1406,7 +1401,7 @@
                 >
 
 <p>动调的时候还发现，不管输什么第22行代码都要先执行一次再回去判断，估计是这个时候对程序做了修改</p>
-<p>在%26基础上加13，且最多是97+0x19，所以是rot13</p>
+<p>在%26基础上加13，对应rot13</p>
 <img  
                      lazyload
                      src="/images/loading.svg"
@@ -1430,15 +1425,6 @@
                       class="" title="img"
                 >
 
-<p>des</p>
-<img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/2023/11/02/0xGame2023%E9%83%A8%E5%88%86Reverse%E4%B8%8EPwn/1698576647083-daaffb9d-9104-4b7b-9724-de6ba3a90a7f.png"
-                      class="" title="img"
-                >
-
-<p>问gpt说是原始key^0x66作为des的key，但是不知道为什么出不了</p>
 <p>官方用ILSpy打开找到main方法就是java，可以看出，程序从资源中拿到 encryptedKey 然后对其 xor 0x66，之后将其分别作为 DES 算法的 IV和 KEY ，将用户的输入加密后进行 base64 编码</p>
 <img  
                      lazyload
@@ -1536,9 +1522,7 @@
 
 <div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">0xGame&#123;t&quot;=v(r%ss&#125;</span><br></pre></td></tr></table></figure></div>
 
-
-
-<p>师傅说显然不对，再看原来题目有bug</p>
+<p>询问师傅后发现题目有bug</p>
 <img  
                      lazyload
                      src="/images/loading.svg"
@@ -1574,7 +1558,7 @@
         
             <li>
                 <strong>更新于
-                    :</strong> 2026-10-05 22:09:23
+                    :</strong> 2026-12-06 13:59:04
             </li>
         
         <li>
@@ -1703,7 +1687,7 @@
 	<div class="post-toc">
 		<div class="toc-title">目录</div>
 		<div class="page-title">0xGame2023部分Reverse与Pwn</div>
-		<ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#Week1"><span class="nav-text">Week1</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Re"><span class="nav-text">Re</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%95%B0%E5%AD%97%E7%AD%91%E5%9F%BA"><span class="nav-text">数字筑基</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BB%A3%E7%A0%81%E9%87%91%E4%B8%B9"><span class="nav-text">代码金丹</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%BD%91%E7%BB%9C%E5%85%83%E5%A9%B4"><span class="nav-text">网络元婴</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%99%9A%E6%8B%9F%E5%8C%96%E7%A5%9E"><span class="nav-text">虚拟化神</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%B5%9B%E5%8D%9A%E5%A4%A9%E5%B0%8A"><span class="nav-text">赛博天尊</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%89%BE%E4%B8%8D%E5%88%B0%E7%9A%84flag"><span class="nav-text">找不到的flag</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ret2syscall"><span class="nav-text">ret2syscall</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ret2text"><span class="nav-text">ret2text</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ret2shellcode"><span class="nav-text">ret2shellcode</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Week2"><span class="nav-text">Week2</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Re-1"><span class="nav-text">Re</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AC%A6%E6%96%87%E8%A7%A3%E5%AF%86%E5%B8%88"><span class="nav-text">符文解密师</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%BC%96%E8%AF%91%E9%80%86%E6%97%85%E8%80%85"><span class="nav-text">编译逆旅者</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%A0%81%E6%B5%B7%E8%88%B5%E5%B8%88"><span class="nav-text">码海舵师</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%B3%A8%E5%86%8C%E4%BE%A6%E6%8E%A2"><span class="nav-text">注册侦探</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%A3%B3%E8%89%BA%E5%A4%A7%E5%B8%88"><span class="nav-text">壳艺大师</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Pwn"><span class="nav-text">Pwn</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#ezshop"><span class="nav-text">ezshop</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Week3"><span class="nav-text">Week3</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Re-2"><span class="nav-text">Re</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BB%A3%E7%A0%81%E5%90%AF%E7%A4%BA%E5%BD%95"><span class="nav-text">代码启示录</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%97%8B%E8%BD%AC%E5%AF%86%E7%A0%81%E5%9F%8E"><span class="nav-text">旋转密码城</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%95%B0%E5%AD%97%E5%B9%BD%E7%81%B5%E5%9F%8E"><span class="nav-text">数字幽灵城</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8F%98%E9%87%8F%E8%BF%B7%E5%9F%8E"><span class="nav-text">变量迷城</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%99%9A%E6%9E%84%E6%A0%B8%E5%BF%83"><span class="nav-text">虚构核心</span></a></li><li class="nav-item nav-level-3"><a class="nav-link"><span class="nav-text"></span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Week4"><span class="nav-text">Week4</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Re-3"><span class="nav-text">Re</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BA%8C%E8%BF%9B%E5%88%B6%E5%AD%A6%E5%BE%92"><span class="nav-text">二进制学徒</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BB%A3%E7%A0%81%E6%82%9F%E9%81%93%E8%80%85"><span class="nav-text">代码悟道者</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%8C%87%E4%BB%A4%E7%A5%9E%E4%BD%BF"><span class="nav-text">指令神使</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AE%97%E6%B3%95%E7%A5%AD%E5%8F%B8"><span class="nav-text">算法祭司</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%86%85%E5%AD%98%E6%98%9F%E6%97%85%E8%80%85"><span class="nav-text">内存星旅者</span></a></li></ol></li></ol></li></ol>
+		<ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#Week1"><span class="nav-text">Week1</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Reverse"><span class="nav-text">Reverse</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%95%B0%E5%AD%97%E7%AD%91%E5%9F%BA"><span class="nav-text">数字筑基</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BB%A3%E7%A0%81%E9%87%91%E4%B8%B9"><span class="nav-text">代码金丹</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%BD%91%E7%BB%9C%E5%85%83%E5%A9%B4"><span class="nav-text">网络元婴</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%99%9A%E6%8B%9F%E5%8C%96%E7%A5%9E"><span class="nav-text">虚拟化神</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%B5%9B%E5%8D%9A%E5%A4%A9%E5%B0%8A"><span class="nav-text">赛博天尊</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%89%BE%E4%B8%8D%E5%88%B0%E7%9A%84flag"><span class="nav-text">找不到的flag</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ret2syscall"><span class="nav-text">ret2syscall</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ret2text"><span class="nav-text">ret2text</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ret2shellcode"><span class="nav-text">ret2shellcode</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Week2"><span class="nav-text">Week2</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Reverse-1"><span class="nav-text">Reverse</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AC%A6%E6%96%87%E8%A7%A3%E5%AF%86%E5%B8%88"><span class="nav-text">符文解密师</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%BC%96%E8%AF%91%E9%80%86%E6%97%85%E8%80%85"><span class="nav-text">编译逆旅者</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%A0%81%E6%B5%B7%E8%88%B5%E5%B8%88"><span class="nav-text">码海舵师</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%B3%A8%E5%86%8C%E4%BE%A6%E6%8E%A2"><span class="nav-text">注册侦探</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%A3%B3%E8%89%BA%E5%A4%A7%E5%B8%88"><span class="nav-text">壳艺大师</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Pwn"><span class="nav-text">Pwn</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#ezshop"><span class="nav-text">ezshop</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Week3"><span class="nav-text">Week3</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Reverse-2"><span class="nav-text">Reverse</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BB%A3%E7%A0%81%E5%90%AF%E7%A4%BA%E5%BD%95"><span class="nav-text">代码启示录</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%97%8B%E8%BD%AC%E5%AF%86%E7%A0%81%E5%9F%8E"><span class="nav-text">旋转密码城</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%95%B0%E5%AD%97%E5%B9%BD%E7%81%B5%E5%9F%8E"><span class="nav-text">数字幽灵城</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8F%98%E9%87%8F%E8%BF%B7%E5%9F%8E"><span class="nav-text">变量迷城</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%99%9A%E6%9E%84%E6%A0%B8%E5%BF%83"><span class="nav-text">虚构核心</span></a></li><li class="nav-item nav-level-3"><a class="nav-link"><span class="nav-text"></span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Week4"><span class="nav-text">Week4</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Reverse-3"><span class="nav-text">Reverse</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BA%8C%E8%BF%9B%E5%88%B6%E5%AD%A6%E5%BE%92"><span class="nav-text">二进制学徒</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BB%A3%E7%A0%81%E6%82%9F%E9%81%93%E8%80%85"><span class="nav-text">代码悟道者</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%8C%87%E4%BB%A4%E7%A5%9E%E4%BD%BF"><span class="nav-text">指令神使</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AE%97%E6%B3%95%E7%A5%AD%E5%8F%B8"><span class="nav-text">算法祭司</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%86%85%E5%AD%98%E6%98%9F%E6%97%85%E8%80%85"><span class="nav-text">内存星旅者</span></a></li></ol></li></ol></li></ol>
 
 	</div>
 </div>
