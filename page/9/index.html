@@ -513,7 +513,7 @@
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">97</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">98</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -553,7 +553,7 @@
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">97</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">98</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -568,6 +568,94 @@
 			<div class="main-content">
 				<div class="home-content-container">
     <ul class="home-article-list">
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2023/11/04/NewStar2023%E9%83%A8%E5%88%86Reverse%E4%B8%8EPwn/">
+                            NewStar2023部分Reverse与Pwn
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                            Week1Reverseeasy_re把flag拆开了，拼起来就行
+
+
+
+
+KE脱壳
+
+
+输入加1
+
+
+
+
+ELF先加密，再base64
+
+
+
+
+
+
+直接交发现不对
+
+
+用下面这种方法把字节转字符串告诉我\x8f不能转化，于是去用python算一下
+
+
+
+
+是下划线，那就在单词之间各加一下划线，且数量刚好对的上
+字节类型也可以和数字进行运算
+
+
+b64decode也可以解字节，最后解完得到的...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sat Nov 04 2023 17:14:55 GMT+0800">
+                
+                    2023-11-04
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/%E6%AF%94%E8%B5%9Bwp/">比赛wp</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+    </div>
+
+    <a href="/2023/11/04/NewStar2023%E9%83%A8%E5%88%86Reverse%E4%B8%8EPwn/">阅读全文<span class="seo-reader-text">NewStar2023部分Reverse与Pwn</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
         
             <li class="home-article-item">
 
@@ -1273,90 +1361,6 @@ number在exe中比较难分析，直接从cpp中拿
                 </div>
             </li>
         
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2023/08/25/WMCTF2023%E9%83%A8%E5%88%86Reverse/">
-                            WMCTF2023部分Reverse
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                            Reverseez_android
-
-JNI_Onload函数里动态注册sub_2B90为CheckUsername，sub_32F0为check2
-
-
-sub_2B90里的sub_57D0函数是RC4魔改，最后多一步异或i
-
-
-先求出RC4_key
-
-
-123456a=[0x61, 0x1A, 0xA2, 0x79, 0xE6, 0x14, 0x1B, 0x21]b=[0x50, 0x28...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Fri Aug 25 2023 16:23:46 GMT+0800">
-                
-                    2023-08-25
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/%E6%AF%94%E8%B5%9Bwp/">比赛wp</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/RC4/">RC4</a>&nbsp;
-                        </li>
-                    
-                        <li>
-                            | 
-                            <a href="/tags/AES/">AES</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2023/08/25/WMCTF2023%E9%83%A8%E5%88%86Reverse/">阅读全文<span class="seo-reader-text">WMCTF2023部分Reverse</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
     </ul>
 
     <div class="home-paginator px-7 py-5">
@@ -1387,7 +1391,7 @@ sub_2B90里的sub_57D0函数是RC4魔改，最后多一步异或i
                 
                 <p class="post-count space-x-0.5">
                     <span>
-                        共撰写了 97 篇文章
+                        共撰写了 98 篇文章
                     </span>
                     
                 </p>
