@@ -1189,23 +1189,21 @@ d&#x2F;i，有符号...
                     <div class="home-article-content markdown-body">
                         
                             
-                            简介目的：与输入函数搭配使用，实现任意地址写；变相增加溢出长度
-本质：将rbp&#x2F;rsp迁移至其他地方的一种手段
-常用指令：leave;ret
-leave指令之前：
+                            简介本质：溢出长度不够写payload，通过将rbp&amp;rsp迁移至其他地方的方式，增加溢出长度
+leave指令分为两步，执行之前：
 
 
-mov rsp,rbp(mov rsp to rbp）
+第一步：mov rsp,rbp(mov rsp to rbp）
 
 
-pop rbp（把rsp指向的内容赋值给rbp）
+第二步：pop rbp（把rsp指向的内容赋值给rbp）
 
 
 覆盖到rbp——任意地址写
 
 
 
-要使passwd和rbp-4是同一块内存，把rbp修改为passwd...
+要使passwd和rbp-4是同一块内存，把rbp修改为passwd+4，第二次读入需...
                         
                     </div>
 
