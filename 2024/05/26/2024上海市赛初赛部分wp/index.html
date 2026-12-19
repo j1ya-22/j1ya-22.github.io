@@ -94,7 +94,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://j1ya-22.github.io/images/redefine-og.webp">
 <meta property="article:published_time" content="2024-05-26T03:27:31.000Z">
-<meta property="article:modified_time" content="2026-07-30T09:35:46.714Z">
+<meta property="article:modified_time" content="2026-12-19T07:47:41.992Z">
 <meta property="article:author" content="j1ya">
 <meta property="article:tag" content="frida">
 <meta property="article:tag" content="SMC">
@@ -534,8 +534,8 @@
     
         <span class="article-date article-meta-item">
             <i class="fa-regular fa-wrench"></i>&nbsp;
-            <span class="desktop">2026-07-30 17:35:46</span>
-            <span class="mobile">2026-07-30 17:35:46</span>
+            <span class="desktop">2026-12-19 15:47:41</span>
+            <span class="mobile">2026-12-19 15:47:41</span>
             <span class="hover-info">更新</span>
         </span>
     
@@ -719,7 +719,7 @@
                       class="" title="img"
                 >
 
-<h2 id="ez-iot-2"><a href="#ez-iot-2" class="headerlink" title="ez_iot-2"></a>ez_iot-2</h2><img  
+<h2 id="ez-iot-1"><a href="#ez-iot-1" class="headerlink" title="ez_iot-1"></a>ez_iot-1</h2><img  
                      lazyload
                      src="/images/loading.svg"
                      data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1716648938024-3fc4ac11-6fa2-4cb6-9b2f-79aaa1de8f7e.png"
@@ -727,7 +727,7 @@
                 >
 
 <p>想着bin转hex，但hex无法查看</p>
-<p>file之后搜信息发现是原题</p>
+<p>file之后搜信息发现有类似的题</p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/qq_40934487/article/details/90759362" >https://blog.csdn.net/qq_40934487/article/details/90759362<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a></p>
 <p>无法执行sh，用unsquashfs提取后tmp目录无backdoor</p>
 <img  
@@ -736,6 +736,94 @@
                      data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1716693924453-bbffbb45-6463-4d49-850e-10a3e1bbb9d1.png"
                       class="" title="img"
                 >
+
+<p>后面发现可以查看文件修改时间</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1716807766459-41614af0-3cee-480d-88a9-8d1fe7199efe.png"
+                      class="" title="img"
+                >
+
+<p>发现bash文件时间明显不对，然后去脱壳</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1716807800093-b6637502-f524-460b-91a4-5b104b05dc69.png"
+                      class="" title="img"
+                >
+
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1716809642922-a54a936c-6adc-4aaa-9e73-a55f3fe452d9.png"
+                      class="" title="img"
+                >
+
+<div class="code-container" data-rel="Python"><figure class="iseeu highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">a=[ <span class="number">0x05</span>, <span class="number">0x0F</span>, <span class="number">0x02</span>, <span class="number">0x04</span>, <span class="number">0x18</span>, <span class="number">0x36</span>, <span class="number">0x55</span>, <span class="number">0x2F</span>, <span class="number">0x55</span>, <span class="number">0x27</span>,</span><br><span class="line">  <span class="number">0x56</span>, <span class="number">0x55</span>, <span class="number">0x55</span>, <span class="number">0x22</span>, <span class="number">0x56</span>, <span class="number">0x3A</span>, <span class="number">0x51</span>, <span class="number">0x35</span>, <span class="number">0x56</span>, <span class="number">0x56</span>,</span><br><span class="line">  <span class="number">0x12</span>, <span class="number">0x26</span>, <span class="number">0x56</span>, <span class="number">0x39</span>, <span class="number">0x16</span>, <span class="number">0x55</span>, <span class="number">0x56</span>, <span class="number">0x2F</span>, <span class="number">0x16</span>, <span class="number">0x51</span>,</span><br><span class="line">  <span class="number">0x55</span>, <span class="number">0x3A</span>, <span class="number">0x20</span>, <span class="number">0x24</span>, <span class="number">0x56</span>, <span class="number">0x39</span>, <span class="number">0x20</span>, <span class="number">0x1E</span>]</span><br><span class="line"><span class="built_in">print</span>(<span class="built_in">len</span>(a))</span><br><span class="line">flag=<span class="string">&#x27;&#x27;</span></span><br><span class="line"><span class="keyword">for</span> i <span class="keyword">in</span> <span class="built_in">range</span>(<span class="built_in">len</span>(a)):</span><br><span class="line">    flag+=<span class="built_in">chr</span>(a[i]^<span class="number">0x63</span>)</span><br><span class="line"><span class="built_in">print</span>(flag)</span><br><span class="line"><span class="comment">#flag&#123;U6L6D566A5Y2V55qE5Zu65Lu26YCG5ZC&#125;</span></span><br></pre></td></tr></table></figure></div>
+
+<h2 id="easystm32-1"><a href="#easystm32-1" class="headerlink" title="easystm32-1"></a>easystm32-1</h2><img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1716648966270-5639e8ce-043f-426f-9092-2d066d81246b.png"
+                      class="" title="img"
+                >
+
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1718978938211-574d8e29-50ff-49bf-97b1-83cbdd2518fb.png"
+                      class="" title="img"
+                >
+
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1718979054271-1762a15c-fbbe-4a45-8f4c-7f430973a367.png"
+                      class="" title="img"
+                >
+
+<p>下面的数据不用改</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1718982394892-3cb5d9c9-6e83-45d3-a98d-9d37a55e4261.png"
+                      class="" title="img"
+                >
+
+<p>先选中再强制转化，比直接第一行按c效果好（按的次数会有点多）</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1718983695960-86e9533b-d858-4535-bf80-f39292848d38.png"
+                      class="" title="img"
+                >
+
+<p>之后直接按a</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1718983771008-f68185ca-e976-474b-ad92-2eb234782bb8.png"
+                      class="" title="img"
+                >
+
+<p>找到加密逻辑是异或i</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1718983461069-bb6fa736-f227-4f54-8984-2ec1f1275f5c.png"
+                      class="" title="img"
+                >
+
+<p>密文可以根据算法直接搜前两位，这里应该是分析过度为代码了</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/05/26/2024%E4%B8%8A%E6%B5%B7%E5%B8%82%E8%B5%9B%E5%88%9D%E8%B5%9B%E9%83%A8%E5%88%86wp/1719016979280-c6281b1b-4817-4f50-950c-372a5ab3822c.png"
+                      class="" title="img"
+                >
+
+<div class="code-container" data-rel="Python"><figure class="iseeu highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">a=[<span class="number">0x66</span>,<span class="number">0x6D</span>,<span class="number">0x63</span>,<span class="number">0x64</span>,<span class="number">0x7f</span>,<span class="number">0x57</span>,<span class="number">0x37</span>,<span class="number">0x4b</span>,<span class="number">0x3c</span>,<span class="number">0x7b</span>,<span class="number">0x58</span>,<span class="number">0x40</span>,<span class="number">0x3a</span>,<span class="number">0x70</span>]</span><br><span class="line">b=<span class="string">&#x27;&#x27;</span></span><br><span class="line"><span class="keyword">for</span> i <span class="keyword">in</span> <span class="built_in">range</span>(<span class="number">14</span>):</span><br><span class="line">    b+=<span class="built_in">chr</span>(a[i]^i)</span><br><span class="line"><span class="built_in">print</span>(b)</span><br><span class="line"><span class="comment">#flag&#123;R1L4rRK6&#125;</span></span><br></pre></td></tr></table></figure></div>
 
 <h1 id="数据安全"><a href="#数据安全" class="headerlink" title="数据安全"></a>数据安全</h1><h2 id="API接口安全分析题"><a href="#API接口安全分析题" class="headerlink" title="API接口安全分析题"></a>API接口安全分析题</h2><p><strong>1</strong></p>
 <img  
@@ -820,7 +908,7 @@
         
             <li>
                 <strong>更新于
-                    :</strong> 2026-07-30 17:35:46
+                    :</strong> 2026-12-19 15:47:41
             </li>
         
         <li>
@@ -965,7 +1053,7 @@
 	<div class="post-toc">
 		<div class="toc-title">目录</div>
 		<div class="page-title">2024上海市赛初赛部分wp</div>
-		<ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#Re"><span class="nav-text">Re</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#ez-re"><span class="nav-text">ez_re</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#ez-login"><span class="nav-text">ez_login</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#ez-iot-2"><span class="nav-text">ez_iot-2</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E5%AE%89%E5%85%A8"><span class="nav-text">数据安全</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#API%E6%8E%A5%E5%8F%A3%E5%AE%89%E5%85%A8%E5%88%86%E6%9E%90%E9%A2%98"><span class="nav-text">API接口安全分析题</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E5%8B%92%E7%B4%A2%E5%88%86%E6%9E%90"><span class="nav-text">数据勒索分析</span></a></li></ol></li></ol>
+		<ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#Re"><span class="nav-text">Re</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#ez-re"><span class="nav-text">ez_re</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#ez-login"><span class="nav-text">ez_login</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#ez-iot-1"><span class="nav-text">ez_iot-1</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#easystm32-1"><span class="nav-text">easystm32-1</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E5%AE%89%E5%85%A8"><span class="nav-text">数据安全</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#API%E6%8E%A5%E5%8F%A3%E5%AE%89%E5%85%A8%E5%88%86%E6%9E%90%E9%A2%98"><span class="nav-text">API接口安全分析题</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E5%8B%92%E7%B4%A2%E5%88%86%E6%9E%90"><span class="nav-text">数据勒索分析</span></a></li></ol></li></ol>
 
 	</div>
 </div>
