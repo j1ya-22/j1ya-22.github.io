@@ -523,7 +523,7 @@
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">98</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">99</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -563,7 +563,7 @@
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">98</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">99</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -578,6 +578,67 @@
 			<div class="main-content">
 				<div class="home-content-container">
     <ul class="home-article-list">
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2025/03/21/%E5%9F%BA%E4%BA%8ELeaflet%E6%A1%86%E6%9E%B6%E7%9A%84%E5%9C%A8%E7%BA%BF%E5%9C%B0%E5%9B%BE/">
+                            基于Leaflet框架的在线地图
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                            昨晚和喨爷聊起web端地图，于是突发奇想借助ai和框架做一个简易的系统，以此证实如今AI的强大
+项目结构如下
+
+
+app.py用最典型的Flask框架
+1234567891011121314151617181920212223242526272829from flask import Flask, render_template, jsonifyapp = Flask(__name__)mo...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Fri Mar 21 2025 19:41:52 GMT+0800">
+                
+                    2025-03-21
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/%E9%A1%B9%E7%9B%AE/">项目</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+    </div>
+
+    <a href="/2025/03/21/%E5%9F%BA%E4%BA%8ELeaflet%E6%A1%86%E6%9E%B6%E7%9A%84%E5%9C%A8%E7%BA%BF%E5%9C%B0%E5%9B%BE/">阅读全文<span class="seo-reader-text">基于Leaflet框架的在线地图</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
         
             <li class="home-article-item">
 
@@ -945,17 +1006,17 @@ Base64核心：三转四
                     
                         <li>
                             
-                            <a href="/tags/AES/">AES</a>&nbsp;
-                        </li>
-                    
-                        <li>
-                            | 
                             <a href="/tags/TEA/">TEA</a>&nbsp;
                         </li>
                     
                         <li>
                             | 
                             <a href="/tags/RC4/">RC4</a>&nbsp;
+                        </li>
+                    
+                        <li>
+                            | 
+                            <a href="/tags/AES/">AES</a>&nbsp;
                         </li>
                     
                 </ul>
@@ -1223,12 +1284,12 @@ Base64核心：三转四
                     
                         <li>
                             
-                            <a href="/tags/AES/">AES</a>&nbsp;
+                            <a href="/tags/TEA/">TEA</a>&nbsp;
                         </li>
                     
                         <li>
                             | 
-                            <a href="/tags/TEA/">TEA</a>&nbsp;
+                            <a href="/tags/AES/">AES</a>&nbsp;
                         </li>
                     
                         <li>
@@ -1242,67 +1303,6 @@ Base64核心：三转四
     </div>
 
     <a href="/2024/11/24/Geek2024%E9%83%A8%E5%88%86Reverse%E4%B8%8EPwn/">阅读全文<span class="seo-reader-text">Geek2024部分Reverse与Pwn</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2024/11/14/%E6%95%B0%E6%8D%AE%E4%BF%AE%E6%94%B9%E6%80%BB%E7%BB%93/">
-                            数据修改总结
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                            一般来说，CTF比赛中逆向方向的题目如果按照静态的数据解不出来，且认为程序逻辑分析没有什么的话，有可能动态运行程序的时候数据有修改，下面是几种常见的修改数据的类型
-交叉引用一般数据的修改都可以直接交叉引用ctrl+x或者x找到另外引用该内存的地方，出现的频率也最高
-2025数字中国数字安全赛道初赛数字安全-隐私保护unk_50c0变量在main里面没有赋初值但是后续异或会用到
-
-
-鼠标点在变...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Thu Nov 14 2024 23:49:33 GMT+0800">
-                
-                    2024-11-14
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/%E7%9F%A5%E8%AF%86%E7%82%B9/">知识点</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-    </div>
-
-    <a href="/2024/11/14/%E6%95%B0%E6%8D%AE%E4%BF%AE%E6%94%B9%E6%80%BB%E7%BB%93/">阅读全文<span class="seo-reader-text">数据修改总结</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
 </div>
 
                 </div>
@@ -1338,7 +1338,7 @@ Base64核心：三转四
                 
                 <p class="post-count space-x-0.5">
                     <span>
-                        共撰写了 98 篇文章
+                        共撰写了 99 篇文章
                     </span>
                     
                         <span>
