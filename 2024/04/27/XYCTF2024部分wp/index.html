@@ -94,7 +94,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://j1ya-22.github.io/images/redefine-og.webp">
 <meta property="article:published_time" content="2024-04-27T07:53:29.000Z">
-<meta property="article:modified_time" content="2026-12-19T11:57:07.627Z">
+<meta property="article:modified_time" content="2026-12-20T02:29:00.071Z">
 <meta property="article:author" content="j1ya">
 <meta property="article:tag" content="z3">
 <meta property="article:tag" content="unity逆向">
@@ -547,8 +547,8 @@
     
         <span class="article-date article-meta-item">
             <i class="fa-regular fa-wrench"></i>&nbsp;
-            <span class="desktop">2026-12-19 19:57:07</span>
-            <span class="mobile">2026-12-19 19:57:07</span>
+            <span class="desktop">2026-12-20 10:29</span>
+            <span class="mobile">2026-12-20 10:29</span>
             <span class="hover-info">更新</span>
         </span>
     
@@ -606,12 +606,12 @@
     
     
         <span class="article-wordcount article-meta-item">
-            <i class="fa-regular fa-typewriter"></i>&nbsp;<span>1.1k 字</span>
+            <i class="fa-regular fa-typewriter"></i>&nbsp;<span>1.4k 字</span>
         </span>
     
     
         <span class="article-min2read article-meta-item">
-            <i class="fa-regular fa-clock"></i>&nbsp;<span>4 分钟</span>
+            <i class="fa-regular fa-clock"></i>&nbsp;<span>6 分钟</span>
         </span>
     
     
@@ -645,16 +645,6 @@
                       class="" title="img"
                 >
 
-<p>想起来不是简单的减9，是循环着来</p>
-<img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1712052272078-5cb1c2fc-02e1-4b6d-93b6-1111c3d290e0.png"
-                      class="" title="img"
-                >
-
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">flag&#123;Y0u_KnOw_Crypt0_14_v3ry_Imp0rt@nt!&#125;</span><br></pre></td></tr></table></figure></div>
-
 <img  
                      lazyload
                      src="/images/loading.svg"
@@ -662,8 +652,7 @@
                       class="" title="img"
                 >
 
-<h2 id="miao"><a href="#miao" class="headerlink" title="miao"></a>miao</h2><p>和省赛的差不多</p>
-<img  
+<h2 id="miao"><a href="#miao" class="headerlink" title="miao"></a>miao</h2><img  
                      lazyload
                      src="/images/loading.svg"
                      data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1712052736031-043a026f-64ca-4663-9d85-0f43bf4982ef.png"
@@ -717,13 +706,8 @@
                       class="" title="img"
                 >
 
-<p>直觉是密文相邻两位异或</p>
-<img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1712068022471-94366bc6-8310-40a3-8207-0260b49a23df.png"
-                      class="" title="img"
-                >
+<p>密文相邻两位异或</p>
+<div class="code-container" data-rel="Python"><figure class="iseeu highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">a=[<span class="number">0x76</span>, <span class="number">0x0E</span>, <span class="number">0x77</span>, <span class="number">0x14</span>, <span class="number">0x60</span>, <span class="number">0x06</span>, <span class="number">0x7D</span>, <span class="number">0x04</span>, <span class="number">0x6B</span>, <span class="number">0x1E</span>,</span><br><span class="line">  <span class="number">0x41</span>, <span class="number">0x2A</span>, <span class="number">0x44</span>, <span class="number">0x2B</span>, <span class="number">0x5C</span>, <span class="number">0x03</span>, <span class="number">0x3B</span>, <span class="number">0x0B</span>, <span class="number">0x33</span>, <span class="number">0x05</span>]</span><br><span class="line">flag=<span class="string">&#x27;&#x27;</span></span><br><span class="line">j=<span class="string">&#x27;&#125;&#x27;</span></span><br><span class="line"><span class="built_in">print</span>(<span class="built_in">len</span>(a))</span><br><span class="line"><span class="keyword">for</span> i <span class="keyword">in</span> <span class="built_in">range</span>(<span class="built_in">len</span>(a)-<span class="number">1</span>):</span><br><span class="line">    flag+=<span class="built_in">chr</span>(a[i]^a[i+<span class="number">1</span>])</span><br><span class="line">flag+=<span class="string">&#x27;&#125;&#x27;</span></span><br><span class="line"><span class="built_in">print</span>(flag)</span><br><span class="line"><span class="comment">#xyctf&#123;you_know_8086&#125;</span></span><br></pre></td></tr></table></figure></div>
 
 <h2 id="DebugMe"><a href="#DebugMe" class="headerlink" title="DebugMe"></a>DebugMe</h2><img  
                      lazyload
@@ -787,13 +771,6 @@
                       class="" title="img"
                 >
 
-<img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1712202255450-513c7acb-fedf-4c62-9f18-bb69b6e86683.png"
-                      class="" title="img"
-                >
-
 <p>高版本没有debug</p>
 <img  
                      lazyload
@@ -810,7 +787,7 @@
                       class="" title="img"
                 >
 
-<p>发现还真是zip，同时也是apk，记得最后四位不要，这样才能在模拟器中打开</p>
+<p>发现是apk格式，记得最后四位不要</p>
 <img  
                      lazyload
                      src="/images/loading.svg"
@@ -826,7 +803,7 @@
                       class="" title="img"
                 >
 
-<p>找到db文件了，但是在线工具一直打不开，应该要能想到已经被加密了(师傅提醒,有点misc)，因为数据库这种不加密很危险</p>
+<p>找到db文件了，但是在线工具一直打不开，出题师傅提醒有点misc，想到数据库可能加密了</p>
 <img  
                      lazyload
                      src="/images/loading.svg"
@@ -880,7 +857,7 @@
                       class="" title="img"
                 >
 
-<h2 id="baby-unity-2"><a href="#baby-unity-2" class="headerlink" title="baby_unity-2"></a>baby_unity-2</h2><p><a class="link"   target="_blank" rel="noopener" href="https://www.52pojie.cn/thread-1580642-1-1.html" >https://www.52pojie.cn/thread-1580642-1-1.html<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a></p>
+<h2 id="baby-unity-1"><a href="#baby-unity-1" class="headerlink" title="baby_unity-1"></a>baby_unity-1</h2><p><a class="link"   target="_blank" rel="noopener" href="https://www.52pojie.cn/thread-1580642-1-1.html" >https://www.52pojie.cn/thread-1580642-1-1.html<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a></p>
 <img  
                      lazyload
                      src="/images/loading.svg"
@@ -903,7 +880,7 @@
                       class="" title="img"
                 >
 
-<p>在师傅的提醒下发现有壳，其实想想也应该的，只有这个程序会有改动</p>
+<p>GameAssembler.dll有UPX壳</p>
 <img  
                      lazyload
                      src="/images/loading.svg"
@@ -942,6 +919,55 @@
                       class="" title="img"
                 >
 
+<p>导入符号表</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1714700320621-aa865801-a0bf-4652-9ca3-f15075d577a3.png"
+                      class="" title="img"
+                >
+
+<p>之后连续选择script.json和il2cpp.h</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1714700293416-c9c05cf9-4489-43fa-b148-eba37af0847b.png"
+                      class="" title="img"
+                >
+
+<p>类似于密文</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1714700631193-c2da689c-4c7c-4ee5-bc2b-49cd03236485.png"
+                      class="" title="img"
+                >
+
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1714701943661-3c55c9ac-85d2-4543-b498-1c98db971b7f.png"
+                      class="" title="img"
+                >
+
+<p>放厨子就能解</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1714700784620-f6ae40f9-5fc9-40c4-a7b3-d6a77057d03c.png"
+                      class="" title="img"
+                >
+
+<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">XYCTF&#123;389f6900-e12d-4c54-a85d-64a54af9f84c&#125;</span><br></pre></td></tr></table></figure></div>
+
+<p>算法就是base64然后异或</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1714701784853-7e9e667a-cebe-4c43-871f-15dc3859fd25.png"
+                      class="" title="img"
+                >
+
 <h2 id="ezcube"><a href="#ezcube" class="headerlink" title="ezcube"></a>ezcube</h2><p>看颜色应该是三个中间块没有还原</p>
 <img  
                      lazyload
@@ -969,7 +995,7 @@
 
 <div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">flag&#123;RuRURURuruRR&#125;</span><br></pre></td></tr></table></figure></div>
 
-<h2 id="今夕是何年-2"><a href="#今夕是何年-2" class="headerlink" title="今夕是何年-2"></a>今夕是何年-2</h2><img  
+<h2 id="今夕是何年-1"><a href="#今夕是何年-1" class="headerlink" title="今夕是何年-1"></a>今夕是何年-1</h2><img  
                      lazyload
                      src="/images/loading.svg"
                      data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1712539239937-b3df0244-eee0-4c3a-a6a8-4b4bd1dde81c.png"
@@ -982,15 +1008,41 @@
                      src="/images/loading.svg"
                      data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1712538522256-2949ff9c-dc33-4ea4-be74-ca21e1448739.png"
                       class="" title="img"
+                >发现是龙芯架构
+
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1714706688115-fec915b6-5cc9-46fd-bf1b-0bbf300cc185.png"
+                      class="" title="img"
                 >
 
-<h2 id="ez-rand-2"><a href="#ez-rand-2" class="headerlink" title="ez_rand-2"></a>ez_rand-2</h2><p>看上去像是真随机，没啥想法</p>
+<p>装qemu-user直接运行</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1714706508473-5e0cebc2-616d-4771-9793-c4beea9a2db5.png"
+                      class="" title="img"
+                >
+
+<h2 id="ez-rand-1"><a href="#ez-rand-1" class="headerlink" title="ez_rand-1"></a>ez_rand-1</h2><p>C语言中的srand(time)是伪随机</p>
 <img  
                      lazyload
                      src="/images/loading.svg"
                      data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1712573749281-60369774-2b88-4088-869b-6bc6d933091b.png"
                       class="" title="img"
                 >
+
+<p>伪代码有问题，应该是低16位</p>
+<img  
+                     lazyload
+                     src="/images/loading.svg"
+                     data-src="/2024/04/27/XYCTF2024%E9%83%A8%E5%88%86wp/1714710929350-acff79a0-6e59-44ac-a59f-668b165455d1.png"
+                      class="" title="img"
+                >
+
+<p>根据flag格式爆破seed，然后推出flag</p>
+<div class="code-container" data-rel="C"><figure class="iseeu highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span> <span class="string">&lt;stdio.h&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">include</span> <span class="string">&lt;stdlib.h&gt;</span></span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> u8 unsigned char</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> u16 unsigned short</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> u32 unsigned int</span></span><br><span class="line"><span class="meta">#<span class="keyword">define</span> u64 unsigned long long</span></span><br><span class="line"></span><br><span class="line">u8 ida_chars[] = &#123;</span><br><span class="line">    <span class="number">0x5D</span>, <span class="number">0x0C</span>, <span class="number">0x6C</span>, <span class="number">0xEA</span>, <span class="number">0x46</span>, <span class="number">0x19</span>, <span class="number">0xFC</span>, <span class="number">0x34</span>, <span class="number">0xB2</span>, <span class="number">0x62</span>,</span><br><span class="line">    <span class="number">0x23</span>, <span class="number">0x07</span>, <span class="number">0x62</span>, <span class="number">0x22</span>, <span class="number">0x6E</span>, <span class="number">0xFB</span>, <span class="number">0xB4</span>, <span class="number">0xE8</span>, <span class="number">0xF2</span>, <span class="number">0xA9</span>,</span><br><span class="line">    <span class="number">0x91</span>, <span class="number">0x12</span>, <span class="number">0x21</span>, <span class="number">0x86</span>, <span class="number">0xDB</span>, <span class="number">0x8E</span>, <span class="number">0xE9</span>, <span class="number">0x43</span>, <span class="number">0x4D</span></span><br><span class="line">    &#125;;</span><br><span class="line"></span><br><span class="line"><span class="type">const</span> <span class="type">char</span> *tmpl = <span class="string">&quot;XYCTF&#123;XXXXXXXXXXXXXXXXXXXXXX&#125;&quot;</span>;</span><br><span class="line"></span><br><span class="line"><span class="type">int</span> <span class="title function_">main</span><span class="params">()</span> &#123;</span><br><span class="line">    <span class="keyword">for</span> (u32 i = <span class="number">0</span>; i &lt;= <span class="number">0xFFFF</span>; i++) &#123;</span><br><span class="line">        u32 flag = <span class="number">1</span>;</span><br><span class="line">        srand(i);</span><br><span class="line">        <span class="keyword">for</span> (<span class="type">int</span> j = <span class="number">0</span>; j &lt; <span class="number">29</span>; j++) &#123;</span><br><span class="line">            u32 eax = rand(); <span class="comment">// 16 bits</span></span><br><span class="line">            u32 r8d = eax;</span><br><span class="line">            u64 mul = (u64)eax * (u64)<span class="number">0x80808081</span>;</span><br><span class="line">            u32 edx = (mul &gt;&gt; <span class="number">32</span>) &gt;&gt; <span class="number">7</span>;</span><br><span class="line">            u32 ecx;</span><br><span class="line">            <span class="comment">// always 0:</span></span><br><span class="line">            <span class="comment">// ecx = edx &gt;&gt; 31;</span></span><br><span class="line">            <span class="comment">// edx += ecx;</span></span><br><span class="line">            ecx = edx * <span class="number">0xFF</span>;</span><br><span class="line">            r8d -= ecx;</span><br><span class="line">            r8d ^= ida_chars[j];</span><br><span class="line">            <span class="keyword">if</span> (j &lt; <span class="number">6</span> || j == <span class="number">28</span>) &#123;</span><br><span class="line">                <span class="keyword">if</span> (r8d != tmpl[j]) &#123;</span><br><span class="line">                    flag = <span class="number">0</span>;</span><br><span class="line">                    <span class="keyword">break</span>;</span><br><span class="line">                &#125;</span><br><span class="line">            &#125;</span><br><span class="line">            <span class="comment">// or:</span></span><br><span class="line">            <span class="comment">// if (r8d &lt; 32 || r8d &gt;= 127) &#123;</span></span><br><span class="line">            <span class="comment">//     flag = 0;</span></span><br><span class="line">            <span class="comment">//     break;</span></span><br><span class="line">            <span class="comment">// &#125;</span></span><br><span class="line">        &#125;</span><br><span class="line">        <span class="keyword">if</span> (flag) &#123;</span><br><span class="line">            <span class="built_in">printf</span>(<span class="string">&quot;Seed: %u\t&quot;</span>, i);</span><br><span class="line">            srand(i);</span><br><span class="line">            <span class="keyword">for</span> (<span class="type">int</span> j = <span class="number">0</span>; j &lt; <span class="number">29</span>; j++) &#123;</span><br><span class="line">                u32 eax = rand();</span><br><span class="line">                u32 r8d = eax;</span><br><span class="line">                u64 mul = (u64)eax * (u64)<span class="number">0x80808081</span>;</span><br><span class="line">                u32 edx = (mul &gt;&gt; <span class="number">32</span>) &gt;&gt; <span class="number">7</span>;</span><br><span class="line">                u32 ecx;</span><br><span class="line">                ecx = edx * <span class="number">0xFF</span>;</span><br><span class="line">                r8d -= ecx;</span><br><span class="line">                r8d ^= ida_chars[j];</span><br><span class="line">                <span class="built_in">printf</span>(<span class="string">&quot;%c&quot;</span>, r8d);</span><br><span class="line">            &#125;</span><br><span class="line">            <span class="built_in">printf</span>(<span class="string">&quot;\n&quot;</span>);</span><br><span class="line"></span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line">XYCTF&#123;R@nd_1s_S0_S0_S0_easy!&#125;</span><br></pre></td></tr></table></figure></div>
 
 <h2 id="何须相思煮余年-2"><a href="#何须相思煮余年-2" class="headerlink" title="何须相思煮余年-2"></a>何须相思煮余年-2</h2><p>gpt生成的汇编看不懂</p>
 <div class="code-container" data-rel="Python"><figure class="iseeu highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br></pre></td><td class="code"><pre><span class="line">push ebp</span><br><span class="line">mov ebp, esp</span><br><span class="line">sub esp, <span class="number">0x81ec</span></span><br><span class="line">mov eax, [<span class="number">0xa8</span>]</span><br><span class="line">mov ecx, [<span class="number">0x414040</span>]</span><br><span class="line">xor eax, [<span class="number">0xfc45</span>]</span><br><span class="line">push <span class="number">0x0</span></span><br><span class="line">lea eax, [ebp-<span class="number">0xa0</span>]</span><br><span class="line">push eax</span><br><span class="line">call <span class="number">0xc7a</span></span><br><span class="line">add esp, <span class="number">0xc</span></span><br><span class="line">mov dword ptr [ebp-<span class="number">0xa8</span>], <span class="number">0x27</span></span><br><span class="line">mov dword ptr [ebp-<span class="number">0xa4</span>], <span class="number">0x0</span></span><br><span class="line">jmp short <span class="number">0xf</span></span><br><span class="line">mov ecx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">add ecx, <span class="number">0x1</span></span><br><span class="line">mov dword ptr [ebp-<span class="number">0xa4</span>], ecx</span><br><span class="line">cmp dword ptr [ebp-<span class="number">0xa4</span>], <span class="number">0x27</span></span><br><span class="line">jle short <span class="number">0xf</span></span><br><span class="line">lea ebp, [ebp]</span><br><span class="line">mov edx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov eax, [ebp+<span class="number">0x60</span>]</span><br><span class="line">lea ebx, [ebp+edx-<span class="number">0x3</span>]</span><br><span class="line">mov edx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov ecx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov dword ptr [ebp+ecx*<span class="number">4</span>-<span class="number">0x3</span>], edx</span><br><span class="line">mov edx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov eax, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov dword ptr [ebp+eax*<span class="number">4</span>-<span class="number">0x3</span>], edx</span><br><span class="line">jmp short <span class="number">0x73</span></span><br><span class="line">mov ecx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">add ecx, <span class="number">0x3</span></span><br><span class="line">mov dword ptr [ebp-<span class="number">0xa4</span>], ecx</span><br><span class="line">cmp dword ptr [ebp-<span class="number">0xa4</span>], <span class="number">0x27</span></span><br><span class="line">jle short <span class="number">0x73</span></span><br><span class="line">lea esi, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov ecx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov edx, [ebp+<span class="number">0x60</span>]</span><br><span class="line">sub esi, edx</span><br><span class="line">mov edx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov ecx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov dword ptr [ebp+ecx*<span class="number">4</span>-<span class="number">0x3</span>], edx</span><br><span class="line">mov edx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov eax, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov dword ptr [ebp+eax*<span class="number">4</span>-<span class="number">0x3</span>], edx</span><br><span class="line">jmp short <span class="number">0x38</span></span><br><span class="line">mov ecx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">add ecx, <span class="number">0x3</span></span><br><span class="line">mov dword ptr [ebp-<span class="number">0xa4</span>], ecx</span><br><span class="line">cmp dword ptr [ebp-<span class="number">0xa4</span>], <span class="number">0x27</span></span><br><span class="line">jle short <span class="number">0x38</span></span><br><span class="line">lea edi, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov ecx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov edx, [ebp+<span class="number">0x60</span>]</span><br><span class="line">xor edi, edx</span><br><span class="line">mov edx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov ecx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov dword ptr [ebp+ecx*<span class="number">4</span>-<span class="number">0x3</span>], edx</span><br><span class="line">mov edx, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov eax, [ebp-<span class="number">0xa4</span>]</span><br><span class="line">mov dword ptr [ebp+eax*<span class="number">4</span>-<span class="number">0x3</span>], edx</span><br><span class="line">jmp short <span class="number">0xf7</span></span><br><span class="line">xor eax, eax</span><br><span class="line">mov ecx, [ebp-<span class="number">0x4</span>]</span><br><span class="line">xor ecx, ebp</span><br><span class="line">call <span class="number">0x4</span></span><br><span class="line">mov ebp, esp</span><br><span class="line">ret</span><br></pre></td></tr></table></figure></div>
@@ -1098,7 +1150,7 @@
         
             <li>
                 <strong>更新于
-                    :</strong> 2026-12-19 19:57:07
+                    :</strong> 2026-12-20 10:29:00
             </li>
         
         <li>
@@ -1255,7 +1307,7 @@
 	<div class="post-toc">
 		<div class="toc-title">目录</div>
 		<div class="page-title">XYCTF2024部分wp</div>
-		<ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#Reverse"><span class="nav-text">Reverse</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%81%AA%E6%98%8E%E7%9A%84%E4%BF%A1%E4%BD%BF"><span class="nav-text">聪明的信使</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#miao"><span class="nav-text">miao</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%A4%A7%E5%AD%A6%E7%94%9F"><span class="nav-text">大学生</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#DebugMe"><span class="nav-text">DebugMe</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#TrustMe"><span class="nav-text">TrustMe</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%A0%B8%E6%A0%B8%E6%A1%83"><span class="nav-text">砸核桃</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#baby-unity-2"><span class="nav-text">baby_unity-2</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#ezcube"><span class="nav-text">ezcube</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BB%8A%E5%A4%95%E6%98%AF%E4%BD%95%E5%B9%B4-2"><span class="nav-text">今夕是何年-2</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#ez-rand-2"><span class="nav-text">ez_rand-2</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%95%E9%A1%BB%E7%9B%B8%E6%80%9D%E7%85%AE%E4%BD%99%E5%B9%B4-2"><span class="nav-text">何须相思煮余年-2</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Misc"><span class="nav-text">Misc</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%A5%9E%E4%B9%8B%E5%A5%97-2"><span class="nav-text">神之套-2</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#TCPL"><span class="nav-text">TCPL</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#baby-AIO-2"><span class="nav-text">baby-AIO-2</span></a></li></ol></li></ol>
+		<ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#Reverse"><span class="nav-text">Reverse</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%81%AA%E6%98%8E%E7%9A%84%E4%BF%A1%E4%BD%BF"><span class="nav-text">聪明的信使</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#miao"><span class="nav-text">miao</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%A4%A7%E5%AD%A6%E7%94%9F"><span class="nav-text">大学生</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#DebugMe"><span class="nav-text">DebugMe</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#TrustMe"><span class="nav-text">TrustMe</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%A0%B8%E6%A0%B8%E6%A1%83"><span class="nav-text">砸核桃</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#baby-unity-1"><span class="nav-text">baby_unity-1</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#ezcube"><span class="nav-text">ezcube</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BB%8A%E5%A4%95%E6%98%AF%E4%BD%95%E5%B9%B4-1"><span class="nav-text">今夕是何年-1</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#ez-rand-1"><span class="nav-text">ez_rand-1</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%95%E9%A1%BB%E7%9B%B8%E6%80%9D%E7%85%AE%E4%BD%99%E5%B9%B4-2"><span class="nav-text">何须相思煮余年-2</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Misc"><span class="nav-text">Misc</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%A5%9E%E4%B9%8B%E5%A5%97-2"><span class="nav-text">神之套-2</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#TCPL"><span class="nav-text">TCPL</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#baby-AIO-2"><span class="nav-text">baby-AIO-2</span></a></li></ol></li></ol>
 
 	</div>
 </div>
@@ -1287,7 +1339,7 @@
                     </span>
                     
                         <span>
-                            共 167.2k 字
+                            共 167.5k 字
                         </span>
                     
                 </p>
